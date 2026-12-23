@@ -19,4 +19,4 @@ Places & products I've been fortunate to work on:
 
 Python · TypeScript · Kotlin · C/C++ · AWS · Postgres · K8s · Django · React
 
-[Portfolio](https://lanyy.ca) · [LinkedIn](https://linkedin.com/in/yu-tony/) · [Email](mailto:t8yu@uwaterloo.ca)
+[LinkedIn](https://linkedin.com/in/yu-tony/) · [Email](mailto:t8yu@uwaterloo.ca)
